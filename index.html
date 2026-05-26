@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COTIZADOR DE REPUESTOS TECNOLOGICOS</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="bg-ligth">
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <div class="card-header bg-dark text-white">
+                        <h4 class="mb-0">COTIZADOR DE REPUESTOS TECNOLOGICOS</h4>
+                    </div>
+                    <div class="card-body">
+                        <form action="procesar.php" method="POST">
+
+                            <div class="mb-3">
+                                <label for="componente" class="form-label">Selecciona el componente:</label>
+                                <select class="form-select" id="componente" name="componente" required>
+
+                                    <option value="" disabled selected>Elija una opción</option>
+
+                                    <option value="procesador">Procesador intel core i7</option>
+
+                                    <option value="ram">Memoria RAM 16GB</option>
+                                    <option value="almacenamiento">Unidad SSD 1TB NVme</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="cantidad" class="form-label">Cantidad:</label>
+                                <input type="number" class="form-control" id="cantidad" name="cantidad" min="1"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="institucional" name="institucional"
+                                    value="1">
+                                <label for="institucional" class="form-check-label">Aplicar descuento
+                                    institucional</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100">Calcular Cotización</button>
+                        </form>
+
+                    </div>
+                </div>
+
+</body>
+
+</html>
